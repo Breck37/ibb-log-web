@@ -1,4 +1,5 @@
 import { BarbellLogo } from '@/components/BarbellLogo'
+import { ComingSoon } from '@/components/ComingSoon'
 
 export default function Home() {
   return (
@@ -7,13 +8,14 @@ export default function Home() {
         <BarbellLogo />
 
         <div className="flex flex-col items-center gap-3">
-          <p className="text-xs font-medium uppercase tracking-[3px] text-forge-muted">
+          <p className="text-sm font-medium uppercase tracking-[3px] text-forge-muted">
             Intent. Build. Become.
           </p>
-          <div className="h-px w-8 bg-primary opacity-60" />
-          <p className="text-[11px] font-semibold uppercase tracking-[4px] text-forge-muted opacity-50">
-            Coming Soon
-          </p>
+        </div>
+
+        <div className="flex flex-col items-center gap-3 mt-6">
+          <div className="h-px w-8 bg-primary opacity-40" />
+          <ComingSoon />
         </div>
       </div>
     </main>
